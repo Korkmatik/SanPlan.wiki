@@ -76,3 +76,7 @@ This will display lines and files where the code does not following code style c
 If you are developing on Windows you can run `runStyleChecks.bat` Script. This Script runs the above command.
 
 It is mandatory that the code follows code style conventions. Otherwise it won't be possible to merge into master.
+
+## Pipeline
+
+The CI Pipeline runs tests, coverage and style checks against the code. If you want to run all these steps locally you can use the `runPipeline.bat` Script.
